@@ -1,0 +1,9 @@
+cli_auth_credentials_store = "file"
+model_provider = "cm"
+
+[model_providers.cm]
+name = "CodexManager"
+base_url = "https://codexmanager.tools.home.arpa/v1"
+wire_api = "responses"
+supports_websockets = true
+requires_openai_auth = true
